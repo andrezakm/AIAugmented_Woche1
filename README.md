@@ -8,18 +8,7 @@ Du lernst in dieser Woche, wie du mit Claude aus rohen User-Interviews ein volls
 
 ## Voraussetzungen
 
-Du brauchst Claude — und je nachdem, wie du arbeitest, einen von zwei Wegen. **Beide funktionieren für diesen Kurs gleich gut.** Nimm den, der bei dir schon da ist.
-
-### Weg A — Claude in der Desktop-App
-
-Wenn Claude bei dir schon installiert ist — in vielen Firmen wird die Desktop-App zentral ausgerollt — brauchst du **nichts weiter**: keine Installation, kein Terminal. Du arbeitest direkt in der App.
-
-### Weg B — Claude Code in Cursor
-
-So, wie wir es in Woche 0 eingerichtet haben: links die Dateien, in der Mitte der Editor, im Terminal läuft Claude Code.
-
-- **Claude Code installieren**, falls noch nicht vorhanden → [claude.ai/code](https://claude.ai/code). Folge den Anweisungen auf der Seite für dein Betriebssystem.
-- **Cursor installieren**, falls noch nicht vorhanden → [cursor.com](https://cursor.com)
+Du brauchst nur die **Claude Desktop-App** – so, wie wir sie in Woche 0 eingerichtet haben. Keine weitere Installation, kein Terminal. Du arbeitest im Bereich **Code** der App.
 
 ---
 
@@ -31,26 +20,20 @@ Gehe auf die GitHub-Seite dieses Kurses (den Link findest du auf der Kursplattfo
 
 ![Download ZIP](https://docs.github.com/assets/cb-20363/mw-1440/images/help/repository/code-button.webp)
 
-Entpacke die ZIP-Datei in einen Ordner deiner Wahl — zum Beispiel auf dem Schreibtisch oder in deinen Dokumente-Ordner.
+Entpacke die ZIP-Datei:
 
 - **Mac:** Doppelklick reicht.
 - **Windows:** Rechtsklick → **Alle extrahieren** → **Extrahieren** (nicht nur doppelklicken, sonst stecken die Dateien noch im Archiv).
 
-Der entpackte Ordner heißt `AIAugmented_Woche1-main`.
+Der entpackte Ordner heißt `AIAugmented_Woche1-main`. Lege ihn in deinen Projektordner für den Kurs (z. B. `AI-PM-Kurs`), neben `KursWoche0`.
 
 ### Schritt 2 — Claude im Kursordner öffnen
 
-Claude muss in **genau diesem Ordner** arbeiten — dem, in dem direkt die `CLAUDE.md` liegt. Nimm den Weg, den du oben gewählt hast:
+Claude muss in **genau diesem Ordner** arbeiten — dem, in dem direkt die `CLAUDE.md` liegt.
 
-**Weg A — Desktop-App**
+Öffne die Desktop-App, geh in den Bereich **Code** und starte eine **neue Session** genau in diesem Ordner.
 
-Öffne Claude, starte eine **neue Session** und lenke sie in den entpackten Kursordner.
-
-**Weg B — Cursor**
-
-1. In Cursor: **File → Open Folder** → den entpackten Ordner `AIAugmented_Woche1-main` wählen → **Yes, I trust the authors**.
-2. **Terminal → New Terminal** öffnen.
-3. Im Terminal `claude` eintippen und Enter drücken.
+**Alternativ wie in Woche 0:** Starte eine Session in deinem Projektordner und sag Claude: *„Lade das Repo https://github.com/andrezakm/AIAugmented_Woche1 in einen Unterordner AIAugmented_Woche1 in diesem Ordner."* Danach eine neue Session im neuen Ordner starten.
 
 Claude ist jetzt bereit. Tippe "Starte den Kurs" um zu beginnen.
 
@@ -107,10 +90,7 @@ AIAugmented_Woche1-main/
 
 Für diesen Kurs reicht **Sonnet** vollständig aus — du brauchst kein teureres Modell. Sonnet ist schnell, günstig und liefert für alle Aufgaben im Kurs sehr gute Ergebnisse.
 
-So wählst du es:
-
-- **Desktop-App:** im Modell-Auswahlfeld **Sonnet** wählen.
-- **Cursor:** im Terminal bei Claude `/model` tippen, Enter, dann **Sonnet** aus der Liste wählen.
+So wählst du es: in der Desktop-App im Modell-Auswahlfeld **Sonnet** wählen.
 
 ---
 
